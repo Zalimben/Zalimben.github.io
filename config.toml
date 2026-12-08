@@ -22,7 +22,7 @@ enableRobotsTXT = true
 
 ## Meta Configurations (HTTP Meta tags, OpenGraph & Twitter Cards)
 [params]
-  description = 'Software Engineer, Professor and Coffee Lover'
+  description = 'Software Engineer, University Educator & Author and Coffee Lover'
   images = ['/images/profile.jpg']
 
 ## Profile Configurations
@@ -31,13 +31,13 @@ enableRobotsTXT = true
   firstname = "Saúl"
   lastname = "Zalimben"
   quote = "I try to learn from every experience, good or bad. - Tim Tebow"
-  title = "Software Engineer | Professor | Coffee Lover"
+  title = "Software Engineer | University Educator & Author | Coffee Lover"
   bio = """
-  I am experienced in creating high‐quality code considering the best coding practices, architectural patterns, and performance. 
+  I combine software engineering, university teaching, and technical writing.
 
-  I am interested in devising a better problem‐solving method for challenging tasks and learning new technologies and tools.
+  My work connects software design and computer science foundations with practical problem solving.
 
-  I love teaching, writing, and sharing what I know... and coffee, I love coffee.
+  Explore my engineering work, educational resources, and publications.
   """
 
 ## Contacts Configurations
@@ -56,7 +56,7 @@ enableRobotsTXT = true
   name = "Resume"
   url = "https://drive.google.com/file/d/1qaqftVd5YYmIoREHe-i-aiRBRFU1ntdr/view?usp=sharing"
 [[params.actions]]
-  name = "Review my CV"
+  name = "Academic CV"
   url = "https://drive.google.com/file/d/1vdkxd1E3Y3jIyFXeh1QNu6FDXwe8YHHP/view?usp=sharing"
 
 [[params.actions]]
